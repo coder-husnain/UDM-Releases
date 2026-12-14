@@ -22,6 +22,9 @@
 
 ### Key Highlights
 
+- **Automatic Windows Startup:** Enabled by default on install (`Start UDM automatically when Windows starts` in **Settings**) with single-instance background tray launch (`--startup`).
+- **Crash & Network Auto-Recovery:** Safely verifies and resumes interrupted downloads automatically after Wi-Fi/internet drops or unexpected Windows shutdowns without duplicating jobs or corrupting partial files.
+- **Universal & Adult Website Media Compatibility:** Combines HTML5 DOM, blob MSE network sniffing, HLS (`.m3u8`) / DASH (`.mpd`) manifest detection, `yt-dlp` extraction, and FFmpeg merging across supported general and adult video websites (*subject to website architecture, permissions, session auth, and non-DRM availability*).
 - **Reliable YouTube & Media Engine:** Resumable HTTP byte-range chunking, CDN rotation handling, transient failure retries, and verified FFmpeg video+audio merging.
 - **Direct On-Video Player Button & Browser Popup:** Both the YouTube/HTML5 video player download button and the toolbar popup trigger full video quality analysis and one-click queuing into UDM Desktop.
 - **Smart Webpage Media Detection:** Identifies actual progressive MP4/WebM streams and HLS/DASH manifests without treating ordinary webpages or `blob:` handles as broken file URLs.
