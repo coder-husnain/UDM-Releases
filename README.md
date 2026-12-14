@@ -36,15 +36,14 @@
 
 ### 1. Windows Application
 
-1. Download **`UDM-Setup-x64.exe`** from the link above.
+1. Download **`UDM-Setup-x64.exe`** directly from GitHub Releases above (packaged with LZMA solid compression for fast downloads).
 2. Verify its SHA-256 hash against **`checksums.txt`** if desired (`Get-FileHash UDM-Setup-x64.exe`).
-3. Run **`UDM-Setup-x64.exe`** and follow the setup wizard (choose optional **FFmpeg & FFprobe** setup for 1080p/4K video+audio merging and your browsers).
+3. Run **`UDM-Setup-x64.exe`**: **FFmpeg & FFprobe** and your **detected browsers (Chrome, Edge, Brave, Firefox)** are pre-selected by default. Uninstalling later preserves user downloads, history, settings, and the original `UDM-Setup-x64.exe` untouched.
 
-### 2. Browser Extension (Chrome, Edge, Firefox)
+### 2. Browser Extension (Chrome, Edge, Brave, Firefox)
 
-1. Open **Browsers** in UDM Desktop, enable your browser connector, and click **Folder** to reveal `Browsers\chrome`, `Browsers\edge`, or `Browsers\firefox`.
-2. Load the extension in Developer / Add-ons mode from that folder and ensure native messaging access stays enabled.
-3. Click the extension toolbar icon or any video's **UDM Download** button to connect and download seamlessly.
+1. Native messaging is registered automatically for all existing and future user profiles on setup.
+2. Open **Browsers** in UDM Desktop to view detected profiles, click **Extensions** (copies the folder path and opens `chrome://extensions` / `edge://extensions` / `brave://extensions` / `about:debugging`), and load the extension folder once, then click **Verify all**.
 
 ---
 
