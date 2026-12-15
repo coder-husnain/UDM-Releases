@@ -1,10 +1,12 @@
 # UDM – Universal Download Manager
 
+**Publisher:** [Infolopia](https://infolopia.com) · [https://infolopia.com](https://infolopia.com)  
+**Support:** [contact@infolopia.com](mailto:contact@infolopia.com)  
 **Developed By:**
 - [Muhammad Husnain](https://github.com/coder-husnain) – https://github.com/coder-husnain
 - [Zain Nadeem](https://github.com/zainnadeem786) – https://github.com/zainnadeem786
 
-**Copyright © 2026 Muhammad Husnain · Licensed under the Apache License 2.0**
+**Copyright © 2026 Infolopia · Licensed under the Apache License 2.0**
 
 ---
 
@@ -70,11 +72,14 @@
 
 ---
 
-## Developer Credits & License
+## Publisher, Support & Developer Credits
+
+- **Publisher:** [Infolopia](https://infolopia.com) · https://infolopia.com
+- **Support:** [contact@infolopia.com](mailto:contact@infolopia.com)
 
 **Developed By:**
 - [Muhammad Husnain](https://github.com/coder-husnain) – https://github.com/coder-husnain
 - [Zain Nadeem](https://github.com/zainnadeem786) – https://github.com/zainnadeem786
 
-**Copyright © 2026 Muhammad Husnain**  
+**Copyright © 2026 Infolopia**  
 Licensed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE) for complete license terms. Third-party components are attributed inside the `Notices` directory installed alongside UDM.
