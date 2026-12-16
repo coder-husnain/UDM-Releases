@@ -1,12 +1,12 @@
 # UDM – Universal Download Manager
 
-**Publisher:** [Infolopia](https://infolopia.com) · [https://infolopia.com](https://infolopia.com)  
+**Publisher:** [Infolopia](https://udm.infolopia.com/) · [https://udm.infolopia.com/](https://udm.infolopia.com/)  
 **Support:** [contact@infolopia.com](mailto:contact@infolopia.com)  
 **Developed By:**
 - [Muhammad Husnain](https://github.com/coder-husnain) – https://github.com/coder-husnain
 - [Zain Nadeem](https://github.com/zainnadeem786) – https://github.com/zainnadeem786
 
-**Copyright © 2026 Infolopia · Licensed under the Apache License 2.0**
+**Copyright © 2026 Infolopia · Proprietary Freeware (Free for End Users)**
 
 ---
 
@@ -14,7 +14,11 @@
 
 > **[Download UDM for Windows (64-bit) — UDM-Setup-x64.exe](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Setup-x64.exe)**
 >
-> Release Checksums (`SHA-256`): [`checksums.txt`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/checksums.txt) · [`latest.yml`](latest.yml)
+> **Browser Extensions (Standalone + Optional Desktop):** [`UDM-Chrome-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Chrome-Extension.zip) · [`UDM-Edge-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Edge-Extension.zip) · [`UDM-Firefox-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Firefox-Extension.zip)
+>
+> **Microsoft Store (`UDM by Infolopia`, Store ID `9NTM9CF21P15`):** *Coming Soon (Pending Store Certification)*
+>
+> Release Checksums (`SHA-256`): [`checksums.txt`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/checksums.txt) · [`latest.yml`](latest.yml) · [`EULA.md`](EULA.md)
 
 ---
 
