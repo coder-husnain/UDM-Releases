@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='bhalkiboefgppnogmngkijikiopnbfje'>
-    <updatecheck codebase='https://github.com/coder-husnain/UDM-Releases/releases/download/v0.12.3/UDM-Chrome-Extension.zip' version='0.12.3' />
+    <updatecheck codebase='https://github.com/coder-husnain/UDM-Releases/releases/download/v0.12.4/UDM-Chrome-Extension.zip' version='0.12.4' />
   </app>
 </gupdate>

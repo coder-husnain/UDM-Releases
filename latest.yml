@@ -1,9 +1,9 @@
-version: 0.12.3
-tag: v0.12.3
+version: 0.12.4
+tag: v0.12.4
 path: UDM-Setup-x64.exe
-sha256: 4ef24c8535c78ee51f9eb88cbdedad3d7216d8a7396d4ae667bf713c46ea3da8
-size: 53722873
-publishedAtUtc: 2026-12-16T12:35:45Z
+sha256: a984fe60f350e1894462734bd218534d814ad8d6d01e7d190b0af54d892ac16a
+size: 53741871
+publishedAtUtc: 2026-12-16T16:33:13Z
 graceDays: 0
 mandatoryImmediate: false
-downloadUrl: https://github.com/coder-husnain/UDM-Releases/releases/download/v0.12.3/UDM-Setup-x64.exe
+downloadUrl: https://github.com/coder-husnain/UDM-Releases/releases/download/v0.12.4/UDM-Setup-x64.exe
