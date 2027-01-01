@@ -1,20 +1,20 @@
-# UDM – Universal Download Manager
+# UDM – Universal Download Manager (Public Releases & Documentation)
 
-**Publisher:** [Infolopia](https://udm.infolopia.com/) · [https://udm.infolopia.com/](https://udm.infolopia.com/)  
+**Publisher:** [Infolopia](https://infolopia.com/) · https://infolopia.com  
 **Support:** [contact@infolopia.com](mailto:contact@infolopia.com)  
 **Developed By:**
 - [Muhammad Husnain](https://github.com/coder-husnain) – https://github.com/coder-husnain
 - [Zain Nadeem](https://github.com/zainnadeem786) – https://github.com/zainnadeem786
 
-**Copyright © 2026 Infolopia · Proprietary Freeware (Free for End Users)**
+**Copyright © 2026 Infolopia · Apache License 2.0**
 
 ---
 
-## Download UDM for Windows (64-bit)
+## Official Downloads on GitHub Releases
 
 > **[Download UDM for Windows (64-bit) — UDM-Setup-x64.exe](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Setup-x64.exe)**
 >
-> **Browser Extensions (Standalone + Optional Desktop):** [`UDM-Chrome-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Chrome-Extension.zip) · [`UDM-Edge-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Edge-Extension.zip) · [`UDM-Firefox-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Firefox-Extension.zip)
+> **Standalone Browser Extension Packages (No Desktop App Required):** [`UDM-Chrome-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Chrome-Extension.zip) · [`UDM-Edge-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Edge-Extension.zip) · [`UDM-Firefox-Extension.zip`](https://github.com/coder-husnain/UDM-Releases/releases/latest/download/UDM-Firefox-Extension.zip)
 >
 > **Microsoft Store (`UDM by Infolopia`, Store ID `9NTM9CF21P15`):** *Coming Soon (Pending Store Certification)*
 >
@@ -24,44 +24,91 @@
 
 ## Overview
 
-**UDM (Universal Download Manager)** is a fast, local-first Windows desktop download manager and browser companion for downloading videos, adaptive media streams, and general files reliably. All downloads, queue state, history, and preferences stay locally on your Windows PC.
+**UDM (Universal Download Manager)** offers two independent ways to download videos, adaptive media streams, audio tracks, and general files cleanly and privately:
 
-### Key Highlights
-
-- **Automatic Windows Startup:** Enabled by default on install (`Start UDM automatically when Windows starts` in **Settings**) with single-instance background tray launch (`--startup`).
-- **Crash & Network Auto-Recovery:** Safely verifies and resumes interrupted downloads automatically after Wi-Fi/internet drops or unexpected Windows shutdowns without duplicating jobs or corrupting partial files.
-- **Universal & Adult Website Media Compatibility:** Combines HTML5 DOM, blob MSE network sniffing, HLS (`.m3u8`) / DASH (`.mpd`) manifest detection, `yt-dlp` extraction, and FFmpeg merging across supported general and adult video websites (*subject to website architecture, permissions, session auth, and non-DRM availability*).
-- **Reliable YouTube & Media Engine:** Resumable HTTP byte-range chunking, CDN rotation handling, transient failure retries, and verified FFmpeg video+audio merging.
-- **Direct On-Video Player Button & Browser Popup:** Both the YouTube/HTML5 video player download button and the toolbar popup trigger full video quality analysis and one-click queuing into UDM Desktop.
-- **Smart Webpage Media Detection:** Identifies actual progressive MP4/WebM streams and HLS/DASH manifests without treating ordinary webpages or `blob:` handles as broken file URLs.
-- **General File Downloads:** Intercepts downloadable installers, archives, and documents (`.zip`, `.exe`, `.msi`, `.pdf`, `.rar`, `.7z`, `.docx`, `.xlsx`, `.pptx`, `.txt`, and more) while automatically ignoring image files (`PNG`, `JPG`, `GIF`, `WebP`, `SVG`, `BMP`, `ICO`).
-- **System Tray & Background Operation:** Closing the main window minimizes UDM cleanly to the Windows system tray while active transfers keep running.
-- **Compact Frosted-Glass Notifications:** Bottom-right progress and alert cards stay lightweight and unobtrusive (up to two simultaneous toasts; alerts dismiss after 3 seconds).
-- **Cryptographically Verified Automatic Updates:** Checks ECDSA P-256 signed release metadata, verifies installer SHA-256 checksums before applying silent updates, and enforces a 5-day update window (or immediate patch mode for critical security releases).
+1. **UDM Standalone Browser Extension (Independent — Starting at `v0.12.0`):**  
+   Works **100% independently inside Google Chrome, Microsoft Edge, Brave, and Mozilla Firefox 140+** with its own locally packaged extraction, multi-connection downloader, OPFS 24-hour file retention, and pure TypeScript MP4 + WebM audio/video muxer—**without installing UDM Desktop**.
+2. **UDM Desktop Application for Windows (`UDM-Setup-x64.exe`) + Desktop Companion Extension:**  
+   Native Windows x64 download manager (`Uvd.Desktop.exe`) paired with its dedicated **UDM Desktop Companion** extension (whose version always matches the UDM Desktop release), adding an in-player video download button, `yt-dlp` + FFmpeg merging/conversion, DPAPI-encrypted SQLite history, and crash/reboot auto-recovery.
 
 ---
 
-## Installation & Setup
+## Standalone Browser Extension: Download & Install Without Desktop App
 
-### 1. Windows Application
+Users who only want the browser extension do **not** need to download or install `UDM-Setup-x64.exe`.
 
-1. Download **`UDM-Setup-x64.exe`** directly from GitHub Releases above (packaged with LZMA solid compression for fast downloads).
+### Step 1: Download from GitHub Releases
+
+1. Visit the repository's **Releases** page on GitHub (or use the direct links at the top of this README).
+2. Download the `.zip` archive for your browser:
+   - **Google Chrome or Brave:** `UDM-Chrome-Extension.zip`
+   - **Microsoft Edge:** `UDM-Edge-Extension.zip`
+   - **Mozilla Firefox (140+):** `UDM-Firefox-Extension.zip`
+3. Extract the `.zip` file into a permanent folder on your computer (for example, `Documents\UDM-Extension\`). Keep this folder in place so the browser can continue loading the extension.
+
+### Step 2: Install in Your Browser
+
+| Browser | Simple Installation Steps |
+| --- | --- |
+| **Google Chrome / Brave** | Open `chrome://extensions` (or `brave://extensions`), enable **Developer mode**, click **Load unpacked**, and select the extracted folder containing `manifest.json`. |
+| **Microsoft Edge** | Open `edge://extensions`, turn on **Developer mode**, click **Load unpacked**, and select the extracted folder containing `manifest.json`. |
+| **Mozilla Firefox (140+)** | Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…**, and select `manifest.json` inside the extracted folder. |
+
+4. Refresh any open video tabs and click the **UDM – Universal Download Manager** icon in your browser toolbar.
+
+### Standalone Extension Key Features
+
+- **Zero Desktop Dependency:** Downloads and saves files directly in your browser using `Auto`, `Browser Advanced` (1–8 HTTP `Range` connections), or `Browser Direct` (`chrome.downloads`).
+- **Media & Quality Detection:** Detects HTML5 `<video>`, `<audio>`, shadow DOM media, HLS (`.m3u8`), static DASH (`.mpd`), and supported platform streams (including YouTube quality & audio selection where technically permitted), showing only actually available resolutions and formats.
+- **Local Audio + Video Merging:** Combines separate adaptive video and audio streams locally into playable MP4 or WebM files while preserving original aspect ratio and validating tracks.
+- **URL Refresh & Recovery:** Automatically refreshes expired temporary stream URLs on supported sources and preserves pause/resume/retry behavior.
+- **Dedicated View Downloads Modal & 24-Hour Persistence:** Keeps Standalone extension downloads isolated from unrelated Chrome downloads, separates **Active** vs. **Completed** transfers, and retains completed files in browser storage for **24 hours** so you can click **Save Again** multiple times without re-downloading.
+- **Light / Dark / System Themes:** Built-in theme toggle synchronized across the popup and download manager modal.
+- **Optional Desktop Detection:** Shows **Open Desktop App** if UDM Desktop is installed, or **Get Desktop App** pointing to `https://udm.infolopia.com/downloads`—without ever requiring Desktop.
+
+---
+
+## Independent Version Management & Website Synchronization
+
+UDM keeps its **Standalone Extension** and **Desktop / Companion** release lifecycles strictly separated:
+
+| Component | Version Management |
+| --- | --- |
+| **Standalone Browser Extension** (`extensions/`) | Independent versioning starting at **`v0.12.0`** (`v0.12.0`, `v0.12.1`, `v0.13.0`, etc.), published via dedicated GitHub release tags in the Standalone Extension's public repository. |
+| **UDM Desktop & Desktop Companion** (`src/Desktop` + `desktop-companion-extension/`) | Synchronized together under the UDM Desktop software version (for example `v0.12.5` in `Directory.Build.props`). Standalone Extension tags never change Desktop/Companion versions, and Desktop releases never overwrite the Standalone Extension version. |
+
+- **Automatic Website Version Sync:** The official UDM website (`https://udm.infolopia.com/`) automatically polls the Standalone Extension public repository's GitHub release tags/releases on a scheduled workflow (with conditional `ETag` caching and graceful fallback to the most recently synchronized version if GitHub is temporarily unavailable), updating the displayed Standalone Extension version automatically without manual code edits or manual deployments.
+
+---
+
+## UDM Desktop Application (Windows 64-bit) & Desktop Companion Setup
+
+### 1. Windows Application (`UDM-Setup-x64.exe`)
+
+1. Download **`UDM-Setup-x64.exe`** from GitHub Releases above (packaged with LZMA solid compression).
 2. Verify its SHA-256 hash against **`checksums.txt`** if desired (`Get-FileHash UDM-Setup-x64.exe`).
 3. Run **`UDM-Setup-x64.exe`**: **FFmpeg & FFprobe** and your **detected browsers (Chrome, Edge, Brave, Firefox)** are pre-selected by default. Uninstalling later preserves user downloads, history, settings, and the original `UDM-Setup-x64.exe` untouched.
 
-### 2. Browser Extension (Chrome, Edge, Brave, Firefox)
+### 2. Desktop Companion Extension (Installed With UDM Desktop)
 
-1. Native messaging is registered automatically for all existing and future user profiles on setup.
-2. Open **Browsers** in UDM Desktop to view detected profiles, click **Extensions** (copies the folder path and opens `chrome://extensions` / `edge://extensions` / `brave://extensions` / `about:debugging`), and load the extension folder once, then click **Verify all**.
+1. Native messaging (`com.alkaism.uvd.companion`) is registered automatically for existing and future user profiles during setup.
+2. Open **Browsers** in UDM Desktop to check detected browser profiles, copy the `Browsers\companion\<browser>` path, and load it once in Chrome, Edge, Brave, or Firefox (`Verify & Repair all` checks readiness).
+3. Both the **Standalone Extension** and **Desktop Companion** can run side by side without interfering with each other.
+
+### Desktop Highlights
+
+- **Automatic Windows Startup & System Tray:** Starts cleanly in the background at Windows sign-in (`--startup`) and continues active transfers when minimized to the system tray.
+- **Crash, Network & Shutdown Recovery:** Preserves partial files, `ETag`, `Last-Modified`, and SHA-256 checkpoints in DPAPI-encrypted SQLite; enters a 90-second automatic reconnection countdown on network loss and recovers interrupted tasks after unexpected shutdowns.
+- **Universal Media Engine & Multi-Format Export:** Combines `yt-dlp`, FFmpeg, and FFprobe for `MP4`, `MKV`, `WebM`, `MP3`, `M4A`, `WAV`, `FLAC`, and `Opus` exports across non-DRM public sites.
+- **Cryptographically Verified Auto-Updates:** Validates ECDSA P-256 signed metadata (`updater/update-metadata.json`) and installer SHA-256 digests before silent updates.
 
 ---
 
-## Automatic Updates & Security
+## Usage Limitations & Content Restrictions
 
-- UDM automatically checks [`updater/update-metadata.json`](updater/update-metadata.json) over HTTPS.
-- Every release package and metadata record is signed with **ECDSA P-256** and verified against **SHA-256** before installation.
-- **5-Day Update Policy:** When a new stable release is published, users receive in-app update notifications with a 5-day grace period (with countdown). Once the deadline expires—or immediately for critical security updates—an in-app mandatory update screen ensures the update is installed safely while preserving downloads, history, and settings.
-- Application startup performs runtime binary/script integrity verification (`uvd.integrity.json` + `.sig`).
+- **No DRM Bypass:** Encrypted DRM streams (Widevine / EME `mediaKeys`, DASH `<ContentProtection>`, HLS `SAMPLE-AES`) are intentionally respected and cannot be downloaded.
+- **Login & Access Restrictions:** Private, paywalled, or region/account-gated streams require legitimate access and are not bypassed.
+- **Browser & Network Limits:** In the Standalone Extension, cross-origin (`CORS`) headers, short-lived signed URLs, or Firefox temporary add-on session resets can restrict certain streams where UDM Desktop's native downloader may still be preferred.
 
 ---
 
@@ -69,16 +116,14 @@
 
 | Component | Requirement |
 | --- | --- |
-| **Operating System** | Windows 10 or Windows 11 (64-bit / x64) |
-| **Storage** | ~600 MiB for UDM, embedded runtimes, and FFmpeg tools, plus storage for downloads |
-| **Network** | HTTPS internet connection for transfers and signed update verification |
-| **Browsers (Optional)** | Google Chrome, Microsoft Edge, or Mozilla Firefox 140+ |
+| **Standalone Browser Extension** | Google Chrome, Microsoft Edge, Brave, or Mozilla Firefox **140+** (Windows, macOS, or Linux) |
+| **UDM Desktop Application** | Windows 10 or Windows 11 (64-bit / x64), ~600 MiB disk space, HTTPS internet connection |
 
 ---
 
 ## Publisher, Support & Developer Credits
 
-- **Publisher:** [Infolopia](https://infolopia.com) · https://infolopia.com
+- **Publisher:** [Infolopia](https://infolopia.com/) · https://infolopia.com
 - **Support:** [contact@infolopia.com](mailto:contact@infolopia.com)
 
 **Developed By:**
@@ -86,4 +131,4 @@
 - [Zain Nadeem](https://github.com/zainnadeem786) – https://github.com/zainnadeem786
 
 **Copyright © 2026 Infolopia**  
-Licensed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE) for complete license terms. Third-party components are attributed inside the `Notices` directory installed alongside UDM.
+Licensed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE) for complete license terms and [EULA.md](EULA.md) for distribution notices. Third-party components are attributed inside the `Notices` directory installed alongside UDM.
